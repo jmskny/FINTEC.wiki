@@ -11,3 +11,4 @@ Trader developers bring programming and problem solving skills to the team. They
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
 * Open to different experience levels. Ideally we would like to hire from a competitor high frequency trading firm. 
+* Happy to relocate candidates to Asia. 
