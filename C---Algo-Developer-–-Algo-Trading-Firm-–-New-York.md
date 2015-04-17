@@ -9,4 +9,4 @@ This role is with an established and highly profitable algorithmic trading firm 
 
 REQUIRES KNOWLEDGE OF: [C++11](https://techroles.files.wordpress.com/2015/03/ikm-test-c11.pdf) 
 
-Apply to [James.kennedy@njfsearch.com](James.kennedy@njfsearch.com)
+Apply to [James Kennedy](James.Kennedy@njfsearch.com) 
