@@ -8,7 +8,6 @@ This role is with an established and highly profitable algorithmic trading firm.
 * Education: Computer Science / Electrical Engineering
 * Undergraduate degree from a leading university.
 * Skills: Strong coding, analytical and problem solving.
-* Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
 * Open to different experience levels. Ideally we would like to hire from a competitor high frequency trading firm. 
 * Happy to relocate candidates to Asia. 
