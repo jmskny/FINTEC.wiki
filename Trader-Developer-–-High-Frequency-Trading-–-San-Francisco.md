@@ -7,3 +7,4 @@ This role is with an established and highly profitable algorithmic trading firm.
 * Skills: Strong coding, analytical and problem solving.
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
+* Preference for a junior candidate e.g. 0-2 years of experience 
