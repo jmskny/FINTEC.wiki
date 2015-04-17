@@ -10,4 +10,4 @@ Trader developers bring programming and problem solving skills to the team. They
 * Skills: Strong coding, analytical and problem solving.
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
-* Preference for a junior candidate e.g. 0-2 years of experience
+* Open to different experience levels. Ideally we would like to hire from a competitor high frequency trading firm. 
