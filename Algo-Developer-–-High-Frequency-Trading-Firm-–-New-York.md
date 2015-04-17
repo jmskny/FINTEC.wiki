@@ -7,6 +7,9 @@ This role is with an established and highly profitable algorithmic trading firm 
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
 
-REQUIRES KNOWLEDGE OF: [C++11](https://techroles.files.wordpress.com/2015/03/ikm-test-c11.pdf) 
+Requires solid understanding of [C++11] (https://techroles.files.wordpress.com/2015/03/ikm-test-c11.pdf) 
 
-Apply to [James Kennedy](James.Kennedy@njfsearch.com) 
+Interviews will involve taking a coding test. 
+High scores will be invited to interview.
+
+Apply to: [James Kennedy](James.Kennedy@njfsearch.com) 
