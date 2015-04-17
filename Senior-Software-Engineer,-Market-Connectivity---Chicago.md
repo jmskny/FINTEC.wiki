@@ -8,7 +8,7 @@ This role is with an established systematic hedge fund. The role will involve bu
 * Work with software engineers responsible for core systems to extend functionality for new venue nuances
 * Working on legacy code as well as green field development
 
-**Required Skills: **
+**Required Skills:**
 * 3-5 years of experience developing in C++
 * 2 years developing software in the trading industry
 * Recent experience, preferable within the last 12 months, implementing gateways for FX venues (Currenex, Hotspot, EBS, reuters FX) 
