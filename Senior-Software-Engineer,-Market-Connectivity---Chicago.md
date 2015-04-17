@@ -1,4 +1,4 @@
-This role is with an established systematic hedge fund. The role will involve building market data and order entry gateways for core trading systems, with an initial focus on FX venues.  You will develop and maintain fault-tolerant, low-latency, distributed software using C++. You will collaborate with other engineers, traders and researchers within the firm to contribute to the overall performance of the team. 
+``This role is with an established systematic hedge fund. The role will involve building market data and order entry gateways for core trading systems, with an initial focus on FX venues.  You will develop and maintain fault-tolerant, low-latency, distributed software using C++. You will collaborate with other engineers, traders and researchers within the firm to contribute to the overall performance of the team. 
 
 **Responsibilities:**
 
