@@ -2,7 +2,7 @@ This role is with an established and highly profitable algorithmic trading firm 
 
 **Algo developers** bring programming and problem solving skills to the team. They are analytical & critical thinkers and work on open ended problems that requires the ability to confidently debate and deliberate with team mates. They translate trading trading ideas and concepts into efficient, clean code. 
 
-REQUIRES
+**REQUIRES**
 * Solid understanding of [C++11] (https://techroles.files.wordpress.com/2015/03/ikm-test-c11.pdf) 
 * Education: Computer Science / Electrical Engineering
 * Undergraduate degree from a leading university.
