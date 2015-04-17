@@ -10,4 +10,4 @@ REQUIRES
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
 
-Apply to: [James Kennedy](James.Kennedy@njfsearch.com) 
+Apply to: [james.kennedy@njfsearch.com](james.kennedy@njfsearch.com)
