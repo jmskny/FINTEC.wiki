@@ -9,5 +9,3 @@ REQUIRES
 * Skills: Strong coding, analytical and problem solving.
 * Intern experience nice to have.
 * Contributor to Github, Stack Overflow or similar.
-
-Apply to: james.kennedy@njfsearch.com
